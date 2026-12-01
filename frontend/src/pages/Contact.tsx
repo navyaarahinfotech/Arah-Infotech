@@ -40,7 +40,7 @@ const contactInfo = [
   {
     icon: MapPin,
     title: 'Visit Us',
-    content: 'Ground Floor, 83, Shamukh Empire, Ayyappa Society, Madhapur, Hyderabad, Telangana 500081',
+    content: 'Hyderabad, Bangalore',
     link: 'https://maps.google.com',
   },
   {

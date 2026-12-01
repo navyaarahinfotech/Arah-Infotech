@@ -156,10 +156,7 @@ const Footer = () => {
                   <MapPin className="w-4 h-4" />
                 </div>
                 <address className="not-italic text-sm leading-relaxed">
-                  Ground Floor, 83,<br />
-                  Shamukh Empire, Ayyappa Society,<br />
-                  Madhapur, Hyderabad,<br />
-                  Telangana 500081
+                  Hyderabad, Bangalore
                 </address>
               </div>
             </div>
