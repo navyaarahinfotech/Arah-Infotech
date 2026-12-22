@@ -37,7 +37,7 @@ const Header = () => {
 
   const handleLoginClick = () => {
     setIsOpen(false);
-    window.open('https://hrms-420.netlify.app/', '_blank', 'noopener,noreferrer');
+    window.location.href = 'https://lead-gen-software.vercel.app/';
   };
 
   return (
@@ -143,7 +143,7 @@ const Header = () => {
               </AnimatePresence>
             </Button>
 
-            {/* Login Button - External Link */}
+            {/* Login Button - Redirects to Lead-Gen (Same Tab) */}
             <Button
               variant="outline"
               size="sm"
